@@ -359,7 +359,7 @@
 
   <script>
     // GANTI DENGAN URL WEB APP (/exec) GOOGLE APPS SCRIPT MAS BUDI
-    const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/MASUKKAN_ID_DEPLOYMENT_ANDA/exec';
+    const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbzLZW_0QvPUbXgYi9XUtyHzddL_tfkbUW4Vvb9IKf2WlBUPHp8LAU-IxYlfeHzFihlU/exec';
 
     let currentSession = null;
     let globalMasterData = { klien: [], layanan: [] };
